@@ -1,0 +1,3 @@
+URS is or is going to be an advanced restriction system for a game called Garry's Mod.  It's specially designed to work for a gamemode called Sandbox.  You can restrict anything from spawning stuff to what weapons you have.  
+
+I have intentions of recoding this as the code is a couple of years old and I am much more experienced at coding today.  I look back at my code and dislike my style.  That's a major work in progress, but I'll work on it whenever I can.
