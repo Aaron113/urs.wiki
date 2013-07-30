@@ -15,7 +15,7 @@ ulx loadoutremove [group] [weapons]<br/>
 _Same as above._<br/>
 
 ulx print [limits/restrictions/loadouts/all]<br/>
-_Prints loadouts, restrictions, limits, or all into your console.  This is temporary to make up for not having a menu._
+_Prints loadouts, restrictions, limits, or all into your console.  This is a tool used for debugging._
 
 xgui_urs<br/>
 _Gives access to the XGUI URS menu._
