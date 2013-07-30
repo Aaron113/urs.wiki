@@ -17,11 +17,11 @@ _Same as above._<br/>
 ulx print [limits/restrictions/loadouts/all]<br/>
 _Prints loadouts, restrictions, limits, or all into your console.  This is temporary to make up for not having a menu._
 
-ulx_echours [0/1]<br/>
-_Decides whether to echo URS commands silently or not.  (1=Yes, 0=No)_
-
 xgui_urs<br/>
 _Gives access to the XGUI URS menu._
+
+ulx_echours [0/1]<br/>
+_Decides whether to echo URS commands silently or not.  (1=Yes, 0=No)_
 
 ulx_urs_weaponpickups [0/1/2]<br/>
 _0=Disabled, 1=Include with swep restrictions, 2=Separate restrictions (pickups)_
