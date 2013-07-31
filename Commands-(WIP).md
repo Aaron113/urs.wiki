@@ -1,3 +1,16 @@
+
+***
+
+#### References you should know before using:  <br/> 
+type - The type of restriction or limit you are using.  They will be listed next to each command that uses them.<br/>
+item - This refers to what you wish to restrict.  It could be a prop, swep, anything.  It is only used in restrictions.<br/>
+group(s) - The group or groups you wish this to be applied to.  If plural, use spaces to separate.<br/> 
+weapon(s) - The same a groups only with weapons.<br/>
+number - Simply a number value to specify.  Only used in setlimit.<br/>
+[0/1] - If something has a forward slash like so, this simply means it is limited to these choices and the list is small enough to fit.
+
+***
+#### Fast Travel
 * <a href="#restrict">restrict</a>
 * <a href="#unrestrict">unrestrict</a>
 * <a href="#setlimit">setlimit</a>
@@ -10,19 +23,24 @@
 
 ***
 
-<a name="restrict"></a>ulx restrict [type] [item] [groups]<br/>
-_Separate the groups with spaces.  Types are restricted to the list mentioned in the Features._
+<a name="restrict"></a>**ulx restrict [type] [item] [groups]**<br/>
+<a name="unrestrict"></a>**ulx unrestrict [type] [item] [groups]**<br/>
+_The types of restrictions are limited to: prop, tool, vehicle, effect, swep, npc, ragdoll, sent, pickup, advdupe, and all.  Use *_
 
-Example:  ulx restrict swep weapon_ak47 admin
+_advdupe - Refers to misc stuff (not props, sents, etc.) spawned by <a href="http://wiremod.com">Wiremod's Advanced Duplicator</a> or the <a href="http://www.facepunch.com/threads/showthread.php?t=1136597">Advanced Duplicator 2</a>.  You use the  entity's classname._<br/>
+_swep - Weapons spawned._ <br/>
+_pickup - Weapon pickups._ <br/>
+_all - Everything of a specific type.  Limited to the above types as well._<br/>
+
+_Example Usages:<br/>_
+_ulx restrict swep weapon_ak47 admin<br/>_
+_ulx restrict all swep user<br/>_
+_ulx restrict tool gmod_dynamite * superadmin   (restricts from everyone except superadmin)_
+
 ***
 
-<a name="unrestrict"></a>ulx unrestrict [type] [item] [groups]<br/>
-_Same as above._
-
-***
-
-<a name="setlimit"></a>ulx setlimit [type] [group] [number]<br/>
-_Only supports one group at a time.  You can use -1 to set it back to the default sbox limit._
+<a name="setlimit"></a>**ulx setlimit [type] [group] [number]**<br/>
+_Use this to set custom limits for different types of entities.  You can use -1 to set it back to the default sbox limit.  The types are limited to :  vehicle, effect, npx, ragdoll, prop, and sent._
 
 ***
 
