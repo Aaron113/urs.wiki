@@ -4,7 +4,7 @@
 type - The type of restriction or limit you are using.  They will be listed next to each command that uses them.<br/>
 item - This refers to what you wish to restrict.  It could be a prop, swep, anything.  It is only used in restrictions.<br/>
 group(s) - The group or groups you wish this to be applied to.  If plural, use spaces to separate.<br/> 
-weapon(s) - The same a groups only with weapons.<br/>
+weapon(s) - The same as groups only with weapons.<br/>
 number - Simply a number value to specify.  Only used in setlimit.<br/>
 [0/1] - If something has a forward slash like so, this simply means it is limited to these choices and the list is small enough to fit.
 
