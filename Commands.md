@@ -39,7 +39,7 @@ _ulx restrict tool gmod_dynamite * superadmin   (restricts from everyone except 
 ***
 
 <a name="setlimit"></a>**ulx setlimit [type] [group] [number]**<br/>
-_Use this to set custom limits for different types of entities.  If there is no custom limit, it will default to the default sbox limit.  This cannot be higher than the sbox limit.  You can use -1 to set it back to the default sbox limit.  The types are limited to :  vehicle, effect, npx, ragdoll, prop, and sent._
+_Use this to set custom limits for different types of entities.  If there is no custom limit, it will default to the default sbox limit.  You can use -1 to set it back to the default sbox limit.  The types are limited to :  vehicle, effect, npx, ragdoll, prop, and sent._
 
 _Example Usages:<br/>_
 _ulx setlimit prop superadmin 1337<br/>_
