@@ -15,9 +15,9 @@ number - Simply a number value to specify.  Only used in setlimit.<br/>
 * <a href="#setlimit">setlimit</a>
 * <a href="#loadoutadd">loadoutadd</a> 
 * <a href="#loadoutremove">loadoutremove</a>
-* <a href="#print">print</a> 
 * <a href="#xgui">xgui_urs</a> 
-* <a href="#echo">ulx_echours</a> 
+* <a href="#echocom">ulx_echo_commands</a>
+* <a href="#echospawn">ulx_echo_spawns</a>
 * <a href="#pickups">ulx_urs_weaponpickups</a>
 
 ***
@@ -61,12 +61,12 @@ _Gives access to the XGUI URS menu._
 
 ***
 
-<a name="echo"></a>**ulx_echo_commands [0/1]**<br/>
+<a name="echocom"></a>**ulx_echo_commands [0/1]**<br/>
 _Decides whether to echo URS commands silently or not.  (1=Yes, 0=No)_
 
 ***
 
-<a name="echo"></a>**ulx_echo_spawns [0/1]**<br/>
+<a name="echospawn"></a>**ulx_echo_spawns [0/1]**<br/>
 _Decides whether to echo tool usage, swep spawns, or restricted items spawned.  (1=Yes, 0=No)_
 
 ***
