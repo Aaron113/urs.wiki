@@ -39,7 +39,7 @@ _ulx restrict tool gmod_dynamite * superadmin   (restricts from everyone except 
 ***
 
 <a name="setlimit"></a>**ulx setlimit [type] [group] [number]**<br/>
-_Use this to set custom limits for different types of entities.  If there is no custom limit, it will default to the default sbox limit.  You can use -1 to set it back to the default sbox limit.  The types are limited to :  vehicle, effect, npx, ragdoll, prop, and sent._
+_Use this to set custom limits for different types of entities.  If there is no custom limit, it will default to the default sbox limit.  This cannot be higher than the sbox limit.  You can use -1 to set it back to the default sbox limit.  The types are limited to :  vehicle, effect, npx, ragdoll, prop, and sent._
 
 _Example Usages:<br/>_
 _ulx setlimit prop superadmin 1337<br/>_
@@ -51,21 +51,23 @@ _ulx setlimit prop superadmin -1   (resets to default sbox limits)<br/>_
 <a name="loadoutremove"></a>**ulx loadoutremove [group] [weapons]**<br/>
 _Separate the groups with spaces.  First weapon listed is the one the player will spawn with._<br/>
 _Example:  ulx loadoutadd superadmin weapon_physgun weapon_crowbar_
+_Example:  ulx loadoutremove superadmin * (Deletes the entire loadout)_
 
 ***
 
-<a name="print"></a>**ulx print [limits/restrictions/loadouts/all]**<br/>
-_Prints loadouts, restrictions, limits, or all into your console.  This is a tool used for debugging._
-
-***
 
 <a name="xgui"></a>**xgui_urs**<br/>
 _Gives access to the XGUI URS menu._
 
 ***
 
-<a name="echo"></a>**ulx_echours [0/1]**<br/>
+<a name="echo"></a>**ulx_echo_commands [0/1]**<br/>
 _Decides whether to echo URS commands silently or not.  (1=Yes, 0=No)_
+
+***
+
+<a name="echo"></a>**ulx_echo_spawns [0/1]**<br/>
+_Decides whether to echo tool usage, swep spawns, or restricted items spawned.  (1=Yes, 0=No)_
 
 ***
 
