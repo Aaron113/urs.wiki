@@ -79,5 +79,5 @@ _0=Disabled, 1=Include with swep restrictions, 2=Separate restrictions (pickups)
 
 ***
 
-<a name="sbox"></a>**ulx_urs_overwrite_sbox [0/1/2]**<br/>
+<a name="sbox"></a>**ulx_urs_overwrite_sbox [0/1]**<br/>
 _Use URS limits over default sbox limits (1=Yes, 0=No)_
