@@ -19,6 +19,7 @@ number - Simply a number value to specify.  Only used in setlimit.<br/>
 * <a href="#echocom">ulx_echo_commands</a>
 * <a href="#echospawn">ulx_echo_spawns</a>
 * <a href="#pickups">ulx_urs_weaponpickups</a>
+* <a href="#sbox">ulx_urs_overwrite_sbox</a>
 
 ***
 
@@ -75,3 +76,8 @@ _Decides whether to echo tool usage, swep spawns, or restricted items spawned.  
 
 <a name="pickups"></a>**ulx_urs_weaponpickups [0/1/2]**<br/>
 _0=Disabled, 1=Include with swep restrictions, 2=Separate restrictions (pickups)_
+
+***
+
+<a name="sbox"></a>**ulx_urs_overwrite_sbox [0/1/2]**<br/>
+_Use URS limits over default sbox limits (1=Yes, 0=No)_
