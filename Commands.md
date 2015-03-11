@@ -52,7 +52,7 @@ _ulx setlimit prop superadmin -1   (resets to default sbox limits)<br/>_
 _Separate the groups with spaces.  First weapon listed is the one the player will spawn with._<br/>
 <br/>
 _Example Usages:<br/>_
-_ulx loadoutadd superadmin weapon_physgun weapon_crowbar_
+_ulx loadoutadd superadmin weapon_physgun weapon_crowbar<br/>_
 _ulx loadoutremove superadmin * (Deletes the entire loadout)_
 
 ***
