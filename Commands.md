@@ -24,7 +24,7 @@ number - Simply a number value to specify.  Only used in setlimit.<br/>
 
 <a name="restrict"></a>**ulx restrict [type] [item] [groups]**<br/>
 <a name="unrestrict"></a>**ulx unrestrict [type] [item] [groups]**<br/>
-_The types of restrictions are limited to: prop, tool, vehicle, effect, swep, npc, ragdoll, sent, pickup, advdupe, and all.  Use *_
+_The types of restrictions are limited to: prop, tool, vehicle, effect, swep, npc, ragdoll, sent, pickup, advdupe, and all.  Use * to invert the list making it a whitelist._
 
 _advdupe - Refers to misc stuff (not props, sents, etc.) spawned by <a href="http://wiremod.com">Wiremod's Advanced Duplicator</a> or the <a href="http://www.facepunch.com/threads/showthread.php?t=1136597">Advanced Duplicator 2</a>.  You use the  entity's classname._<br/>
 _swep - Weapons spawned._ <br/>
@@ -50,8 +50,10 @@ _ulx setlimit prop superadmin -1   (resets to default sbox limits)<br/>_
 <a name="loadoutadd"></a>**ulx loadoutadd [group] [weapons]**<br/>
 <a name="loadoutremove"></a>**ulx loadoutremove [group] [weapons]**<br/>
 _Separate the groups with spaces.  First weapon listed is the one the player will spawn with._<br/>
-_Example:  ulx loadoutadd superadmin weapon_physgun weapon_crowbar_
-_Example:  ulx loadoutremove superadmin * (Deletes the entire loadout)_
+<br/>
+_Example Usages:<br/>_
+_ulx loadoutadd superadmin weapon_physgun weapon_crowbar_
+_ulx loadoutremove superadmin * (Deletes the entire loadout)_
 
 ***
 
